@@ -1,0 +1,1 @@
+this directory is my silly little methamphetamine laboratory, where I shove my random trials at things in a way and place that (hopefully) doesn't pollute the relatively cleaner ~src~ directory

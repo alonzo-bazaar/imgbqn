@@ -1,0 +1,8 @@
+* imgbqn
+Small bqn library where I test random things with images
+
+A lot of image processing tasks may be formulated as doing a lot of computation on arrays (with the usual representation of images in memory being a rows*cols*channels array), and I like using bqn as a fun and somewhat overpowered tool for absolutely massacring arrays.
+
+So I'm now trying to wrangle images in bqn because I think it's gonna be very fun, and I can learn about bqn and image processing simultaneously, which sounds like a win win to me.
+
+As the preceding sections of this readme may and have implied, this project is not too serious (as of writing)

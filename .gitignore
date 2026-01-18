@@ -1,0 +1,3 @@
+output_images/*
+# git submodules are for the weak
+stb/

@@ -1,0 +1,7 @@
+This is where I keep all the C code I plan to make to use as a performance baseline.
+
+That is, I have some image processing task I want to add to the library (say something like a kernel, or histogram normalization), I make an initial BQN version, then work on improving the BQN version (in both clarity and performance) whilst also having a c implementation of the same task as a performance baseline.
+
+Aside from [[https://mlochbaum.github.io/BQN/implementation/perf.html][dick measuring contests]] the main purpose of these baselines is immediatly knowing that something is very wrong once my BQN starts being orders of magnitude slower than the C, as they should at the very least be comparable in speed, as far as array processing tasks go (and image processing is mostly array processing tasks).
+
+
