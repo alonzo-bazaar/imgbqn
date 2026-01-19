@@ -2,6 +2,8 @@ output_images/*
 
 # git submodules are for the weak
 stb/
+# don't version the DLLs I use for ffi
+*.so
 
 # images and data created during testing
 wip/*.png
