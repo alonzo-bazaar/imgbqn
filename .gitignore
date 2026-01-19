@@ -1,3 +1,10 @@
 output_images/*
+
 # git submodules are for the weak
 stb/
+
+# images and data created during testing
+wip/*.png
+wip/*.jpg
+wip/*.jpeg
+wip/*.csv

@@ -1,0 +1,13 @@
+in ~test_images/jpg~ :
+- ~equalized.jpg~ (source: https://en.wikipedia.org/wiki/File:Unequalized_Hawkes_Bay_NZ.jpg)
+- ~unequalized.jpg~ (source: https://commons.wikimedia.org/wiki/File:Equalized_Hawkes_Bay_NZ.jpg)
+
+releaded under https://creativecommons.org/licenses/by/2.0/deed.en, so I gotta give attribution
+
+also
+- ~big.jpg~
+- ~mid.jpg~
+- ~smol.jpg~
+are from https://en.wikipedia.org/wiki/The_Hay_Wain
+
+Which is in the public domain so attribution isn't needed, but I find john constable's work to be pretty neat there it is
